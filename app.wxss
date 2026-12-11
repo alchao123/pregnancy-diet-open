@@ -1,0 +1,30 @@
+page {
+  background-color: #F6F8F7;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Segoe UI, Arial, Roboto, 'PingFang SC', 'miui', 'Hiragino Sans GB', 'Microsoft Yahei', sans-serif;
+  color: #1F2937;
+  font-size: 28rpx;
+  box-sizing: border-box;
+}
+
+.status-pill {
+  display: inline-block;
+  padding: 4rpx 14rpx;
+  border-radius: 999rpx;
+  font-size: 22rpx;
+  font-weight: 600;
+}
+
+.status-green {
+  background-color: #D1FAE5;
+  color: #065F46;
+}
+
+.status-yellow {
+  background-color: #FEF3C7;
+  color: #92400E;
+}
+
+.status-red {
+  background-color: #FEE2E2;
+  color: #991B1B;
+}

@@ -1,0 +1,19 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/detail/detail",
+    "pages/list/list",
+    "pages/substitute/substitute",
+    "pages/nutrient/nutrient",
+    "pages/guide/guide"
+  ],
+  "window": {
+    "backgroundTextStyle": "dark",
+    "navigationBarBackgroundColor": "#10B981",
+    "navigationBarTitleText": "孕期安心食谱",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#F6F8F7"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}
